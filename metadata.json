@@ -1,0 +1,6 @@
+{
+  "name": "RISO ADVENTURE – Cemal Cemul Cemil",
+  "description": "A vibrant 3D side-scrolling platform adventure starring Risol Mayo across four delicious food kingdoms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
